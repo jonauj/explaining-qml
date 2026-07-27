@@ -1,0 +1,9 @@
+p_orbitals:
+  n_layers: 6
+  n_components: 3
+d_orbitals:
+  n_layers: 5
+  n_components: 3
+mnist:
+  n_layers: 7
+  n_components: 4

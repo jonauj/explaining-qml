@@ -1,0 +1,17 @@
+{
+  "n_components": 4,
+  "digit_pair": [
+    0,
+    1
+  ],
+  "hidden_dims": [
+    128,
+    64,
+    32
+  ],
+  "final_val_acc": 0.9973628520965576,
+  "test_acc": 0.998734176158905,
+  "test_loss": 0.003490476869046688,
+  "explained_variance": 0.545647382736206,
+  "model_path": "/Users/naujoks/Desktop/QLRP-repo/data/MNIST/0_1/NN/checkpoints/nn_mnist_n4_epoch=07_val_acc=0.997.ckpt"
+}

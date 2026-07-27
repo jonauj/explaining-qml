@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qlrp-xqml"
+version = "1.0.0"
+description = "Companion code for 'Opportunities and limitations of explaining quantum machine learning' (QLRP / taylor-infinity XQML methods)"
+requires-python = "==3.11.*"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+# Flat-module layout: the modules in code/ import each other by their plain
+# names (`import qlrp`), so they are exposed as top-level modules rather than
+# as a package. `uv pip install -e .` makes them importable from any working
+# directory; the notebooks' sys.path insert remains as the no-install path.
+[tool.setuptools]
+package-dir = { "" = "code" }
+py-modules = [
+    "class_BaseExperiment",
+    "class_MNISTExperiment",
+    "class_OrbitalsExperiment",
+    "explanation_methods",
+    "explanation_visualization",
+    "generate_xai_mnist",
+    "generate_xqml_mnist",
+    "generate_xqml_orbitals",
+    "get_mnist_data",
+    "get_orbitals_data",
+    "heatmaps_mnist",
+    "heatmaps_mnist_nn",
+    "heatmaps_orbitals",
+    "hyperparameter_sweep_visualization",
+    "mnist_data_visualization",
+    "mnist_explanation_visualization",
+    "multi_observable_PQC",
+    "neural_network_mnist_train",
+    "orbitals_explanation_visualization",
+    "qlrp",
+    "qlrp_analytical",
+    "utils",
+]
